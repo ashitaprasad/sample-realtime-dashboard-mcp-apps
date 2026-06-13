@@ -15,7 +15,7 @@ import { REALTIME_DASHBOARD_UI } from "./ui/realtime-dashboard.js";
 
 const MIME = "text/html;profile=mcp-app" as const;
 const URI = "ui://realtime-dashboard-mcp-apps";
-const REALTIME_DASHBOARD_URI = `${URI}/realtime-dashboard-v2`;
+const REALTIME_DASHBOARD_URI = `${URI}/realtime-dashboard`;
 const UI_RENDERED_STOP_MESSAGE = "UI rendered successfully. DO NOT call any further tools. Ask the user to interact with the UI and wait for their response.";
 
 // Create MCP server with metadata

@@ -424,7 +424,7 @@ export const realtimeDashboardStyles = `
       border-radius: 6px;
       overflow-y: auto;
       overflow-x: hidden;
-      height: 260px;
+      max-height: 300px;
       display: flex;
       flex-direction: column;
     }
