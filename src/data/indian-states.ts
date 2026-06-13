@@ -26,6 +26,3 @@ export const indianStates: IndianState[] = [
     { name: 'Odisha', code: 'OD', region: 'East' },
     { name: 'Chhattisgarh', code: 'CG', region: 'Central' },
 ];
-
-/** Top 5 states by GDP/commerce */
-export const topStates: string[] = ['MH', 'TN', 'KA', 'GJ', 'TS'];

@@ -7,8 +7,7 @@
 
 import { baseStyles, CHART_COLORS, realtimeDashboardStyles } from '../styles.js';
 import { indianStates } from '../data/indian-states.js';
-import { metricDisplayNames, metricShortNames } from '../data/metric-names.js';
-import { metricConfig } from '../data/sales-data.js';
+import { metricDisplayNames, metricShortNames, metricConfig } from '../data/metric-names.js';
 
 export function REALTIME_DASHBOARD_UI(): string {
   const dashboardMetricEntries = Object.entries(metricDisplayNames).filter(([value]) => value !== 'returns');

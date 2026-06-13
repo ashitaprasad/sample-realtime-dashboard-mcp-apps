@@ -14,13 +14,13 @@ import express, { Request, Response } from "express";
 import { REALTIME_DASHBOARD_UI } from "./ui/realtime-dashboard.js";
 
 const MIME = "text/html;profile=mcp-app" as const;
-const URI = "ui://sample-mcp-apps-chatflow";
+const URI = "ui://realtime-dashboard-mcp-apps";
 const REALTIME_DASHBOARD_URI = `${URI}/realtime-dashboard-v2`;
 const UI_RENDERED_STOP_MESSAGE = "UI rendered successfully. DO NOT call any further tools. Ask the user to interact with the UI and wait for their response.";
 
 // Create MCP server with metadata
 const server = new McpServer({
-  name: "sample-mcp-apps-chatflow",
+  name: "realtime-dashboard-mcp-apps",
   version: "1.0.0",
 });
 
@@ -89,7 +89,7 @@ app.use(express.json());
 
 // Health check endpoint
 app.get("/health", (_req: Request, res: Response) => {
-  res.json({ status: "ok", server: "sample-mcp-apps-chatflow" });
+  res.json({ status: "ok", server: "realtime-dashboard-mcp-apps" });
 });
 
 // MCP endpoint
@@ -125,7 +125,6 @@ app.get("/mcp/sse", async (req: Request, res: Response) => {
 const port = parseInt(process.env.PORT || "3000");
 
 app.listen(port, () => {
-  console.log(`🚀 MCP Apps Chatflow server running at http://localhost:${port}`);
+  console.log(`🚀 MCP Apps Realtime Sales Dashboard server running at http://localhost:${port}`);
   console.log(`📡 MCP endpoint: http://localhost:${port}/mcp`);
-  console.log(`🔍 Test with: npx @modelcontextprotocol/inspector http://localhost:${port}/mcp`);
 });
