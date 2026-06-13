@@ -15,6 +15,10 @@ Read the full article for more details on the project -
 
 [How I Added WebSocket-Powered Realtime Streaming to MCP Apps](https://dev.to/ashita/how-i-added-websocket-powered-realtime-streaming-to-mcp-apps-3oh6)
 
+## Demo
+
+<img width="800" height="557" alt="realtime-dashboard" src="https://github.com/user-attachments/assets/af098aee-bf4e-4fd0-ac92-fdefd3bf1d4f" />
+
 ## Prerequisites
 
 - **Node.js** ≥ 18
