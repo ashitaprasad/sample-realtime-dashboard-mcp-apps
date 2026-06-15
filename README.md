@@ -2,22 +2,22 @@
 
 A live, auto-refreshing sales dashboard built as an [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) server with an embedded rich UI. The dashboard streams simulated sales data for Indian states via WebSocket, rendering KPI cards, state-level rankings, sparkline charts, and a live activity feed — all inside an MCP App iframe.
 
-### Key Features
-
-- **Live KPI Cards** — Revenue, Orders, Conversion Rate, AOV, and New Customers with delta indicators and sparkline micro-charts
-- **State Rankings Chart** — Horizontal bar chart (Chart.js) ranking all states by the selected metric, with toggleable state chips
-- **Activity Feed** — Real-time stream of simulated order, conversion, and customer events across Indian cities
-- **WebSocket Push** — Sub-2-second data refresh via a Python WebSocket server
-
 ## Article
 
-Read the full article for more details on the project - 
+Read the full article for more details on how this functionality is added - 
 
 [How I Added WebSocket-Powered Realtime Streaming to MCP Apps](https://dev.to/ashita/how-i-added-websocket-powered-realtime-streaming-to-mcp-apps-3oh6)
 
 ## Demo
 
 <img width="800" height="557" alt="realtime-dashboard" src="https://github.com/user-attachments/assets/af098aee-bf4e-4fd0-ac92-fdefd3bf1d4f" />
+
+### Key Features
+
+- **Live KPI Cards** — Revenue, Orders, Conversion Rate, AOV, and New Customers with delta indicators and sparkline micro-charts
+- **State Rankings Chart** — Horizontal bar chart (Chart.js) ranking all states by the selected metric, with toggleable state chips
+- **Activity Feed** — Real-time stream of simulated order, conversion, and customer events across Indian cities
+- **WebSocket Push** — Sub-2-second data refresh via a Python WebSocket server
 
 ## Prerequisites
 
